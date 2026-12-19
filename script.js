@@ -136,11 +136,7 @@ const quotes = [
     },
     {
         text: "If you think adventure is dangerous, try routine. It is lethal.",
-        author: "Paul Coelho, The Alchemist"
-    },
-    {
-        text: "You think your pain and your heartbreak are unprecedented in the history of the world, but then you read.",
-        author: "James Baldwin"
+        author: "Paulo Coelho, The Alchemist"
     },
     {
         text: "In the depth of winter, I finally learned that within me there lay an invincible summer.",

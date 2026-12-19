@@ -109,6 +109,17 @@ body {
     color: #f5f1ea;
 }
 
+.desc a {
+    color: #5fa39d;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.desc a:hover {
+    color: #7cc4bd;
+    text-decoration: underline;
+}
+
 /* ================================================
    SECTION HEADERS
    ================================================ */
@@ -354,7 +365,7 @@ a:hover .featured-award .proj-title {
 
 .quote-text {
     font-family: 'Lora', serif;
-    font-size: 1.2rem;
+    font-size: 1.05rem;
     line-height: 1.7;
     color: #f5f1ea;
     margin-bottom: 1rem;
@@ -364,7 +375,7 @@ a:hover .featured-award .proj-title {
 .quote-author {
     font-family: 'Carlito', sans-serif;
     font-style: italic;
-    font-size: 1.1rem;
+    font-size: 0.95rem;
     color: #a9b6c9;
     text-align: center;
     margin-top: 0.5rem;
